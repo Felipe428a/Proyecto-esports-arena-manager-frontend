@@ -85,7 +85,7 @@ Prueba rápida:
 ```bash
 API=https://esports-gateway.onrender.com/api/v1
 curl $API/torneos
-curl -X POST $API/auth/login -H "Content-Type: application/json" -d '{"email":"admin@arena.cl","password":"admin123"}'
+curl -X POST $API/auth/login -H "Content-Type: application/json" -d '{"email":"<email>","password":"<contraseña>"}'
 ```
 
 ## 3. Vercel (frontend)

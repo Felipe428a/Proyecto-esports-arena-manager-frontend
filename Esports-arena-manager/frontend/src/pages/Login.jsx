@@ -2,13 +2,6 @@ import { useState } from 'react'
 import { Navigate, useLocation, useNavigate } from 'react-router'
 import { useAuth } from '../auth/useAuth'
 
-/** Usuarios de prueba (datos iniciales del backend) para la demostración. */
-export const CUENTAS_DEMO = [
-  { rol: 'Administrador', email: 'admin@arena.cl', password: 'admin123' },
-  { rol: 'Organizador', email: 'organizador@arena.cl', password: 'organiza123' },
-  { rol: 'Jugador (capitana)', email: 'fernanda.soto@arena.cl', password: 'jugador123' },
-]
-
 /**
  * Página de login (sesión 2). Llama a login() del contexto: si sale bien, vuelve a la página
  * que se había pedido (state.desde que dejó RutaProtegida) con replace, para no ensuciar el historial.
@@ -77,21 +70,6 @@ export default function Login() {
                   </a>
                 </div>
               </form>
-
-              <div className="tarjeta-info card card-body mt-4">
-                <h2 className="h6 mb-2">Cuentas de prueba</h2>
-                <ul className="mb-0 ps-3 small">
-                  {CUENTAS_DEMO.map((c) => (
-                    <li key={c.email}>
-                      <button type="button" className="btn btn-link btn-sm p-0 align-baseline"
-                        onClick={() => setForm({ email: c.email, password: c.password })}>
-                        {c.rol}
-                      </button>{' '}
-                      — {c.email} / {c.password}
-                    </li>
-                  ))}
-                </ul>
-              </div>
             </div>
           </div>
         </div>

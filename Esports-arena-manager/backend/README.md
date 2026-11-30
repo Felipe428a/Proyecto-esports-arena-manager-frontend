@@ -124,5 +124,4 @@ Guía paso a paso: [`../docs/DESPLIEGUE.md`](../docs/DESPLIEGUE.md).
 
 Con la base vacía, cada servicio carga datos coherentes con los demás (mismos ids): 15 usuarios, 4 juegos,
 6 torneos (fechas relativas a hoy), 4 equipos, inscripciones, partidas con resultados, ranking, premios,
-sanciones y notificaciones. Cuentas: `admin@arena.cl / admin123`, `organizador@arena.cl / organiza123`
-y jugadores `<nombre>@arena.cl / jugador123` (por ejemplo `fernanda.soto@arena.cl`).
+sanciones y notificaciones, incluidas cuentas de prueba para cada rol (sus contraseñas no se publican en el repositorio).
