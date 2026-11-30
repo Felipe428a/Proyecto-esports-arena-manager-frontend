@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="Encoding">
+    <file url="file://$PROJECT_DIR$/Esports-arena-manager/backend/api-gateway/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/Esports-arena-manager/backend/auth-service/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/Esports-arena-manager/backend/discovery-server/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/Esports-arena-manager/backend/game-service/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/Esports-arena-manager/backend/match-service/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/Esports-arena-manager/backend/notification-service/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/Esports-arena-manager/backend/prize-service/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/Esports-arena-manager/backend/ranking-service/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/Esports-arena-manager/backend/registration-service/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/Esports-arena-manager/backend/result-service/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/Esports-arena-manager/backend/sanction-service/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/Esports-arena-manager/backend/team-service/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/Esports-arena-manager/backend/tournament-service/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/Esports-arena-manager/backend/user-service/src/main/java" charset="UTF-8" />
+  </component>
+</project>

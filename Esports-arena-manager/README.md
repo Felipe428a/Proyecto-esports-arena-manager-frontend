@@ -43,12 +43,7 @@ Swagger unificado: **http://localhost:8070/swagger-ui.html** (elige el servicio 
 
 ### Cuentas de prueba (datos iniciales)
 
-| Rol | Email | Contraseña |
-| :-- | :-- | :-- |
-| Administrador | `admin@arena.cl` | `admin123` |
-| Organizador | `organizador@arena.cl` | `organiza123` |
-| Jugador (capitana de *Escuadrón Nocturno*) | `fernanda.soto@arena.cl` | `jugador123` |
-| Jugador con sanción vigente | `benjamin.munoz@arena.cl` | `jugador123` |
+Las cuentas de prueba se crean con los datos iniciales del backend (`DatosIniciales`); sus contraseñas no se publican en el repositorio. Pídelas al equipo.
 
 ## Pruebas
 

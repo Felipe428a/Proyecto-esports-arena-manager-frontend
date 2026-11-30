@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="CompilerConfiguration">
+    <annotationProcessing>
+      <profile name="Maven default annotation processors profile" enabled="true">
+        <sourceOutputDir name="target/generated-sources/annotations" />
+        <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
+        <outputRelativeToContentRoot value="true" />
+        <module name="game-service" />
+        <module name="registration-service" />
+        <module name="tournament-service" />
+        <module name="match-service" />
+        <module name="user-service" />
+        <module name="team-service" />
+        <module name="notification-service" />
+        <module name="prize-service" />
+        <module name="auth-service" />
+        <module name="discovery-server" />
+        <module name="ranking-service" />
+        <module name="api-gateway" />
+        <module name="sanction-service" />
+        <module name="result-service" />
+      </profile>
+    </annotationProcessing>
+  </component>
+  <component name="JavacSettings">
+    <option name="ADDITIONAL_OPTIONS_OVERRIDE">
+      <module name="api-gateway" options="-parameters" />
+      <module name="auth-service" options="-parameters" />
+      <module name="discovery-server" options="-parameters" />
+      <module name="game-service" options="-parameters" />
+      <module name="match-service" options="-parameters" />
+      <module name="notification-service" options="-parameters" />
+      <module name="prize-service" options="-parameters" />
+      <module name="ranking-service" options="-parameters" />
+      <module name="registration-service" options="-parameters" />
+      <module name="result-service" options="-parameters" />
+      <module name="sanction-service" options="-parameters" />
+      <module name="team-service" options="-parameters" />
+      <module name="tournament-service" options="-parameters" />
+      <module name="user-service" options="-parameters" />
+    </option>
+  </component>
+</project>

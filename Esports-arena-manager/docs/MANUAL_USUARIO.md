@@ -10,7 +10,7 @@ inscripciones, partidas, resultados y sanciones. Lo que cada persona puede hacer
 | **Organizador** | Todo lo del jugador + panel de gestión: torneos, partidas y resultados, sanciones |
 | **Administrador** | Todo lo del organizador + juegos, cuentas y roles, y eliminar torneos |
 
-Cuentas de prueba: `admin@arena.cl / admin123`, `organizador@arena.cl / organiza123`, `fernanda.soto@arena.cl / jugador123`.
+Hay una cuenta de prueba por rol (administrador, organizador y jugador); sus contraseñas las entrega el equipo.
 
 ---
 
